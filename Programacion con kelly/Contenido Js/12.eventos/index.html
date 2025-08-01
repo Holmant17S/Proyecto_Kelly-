@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 class="stylered">Mouse y teclado</h1>
+    <p id="parrafo" class="parrafo" onmousemove="capturaMove()">Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime beatae explicabo itaque, similique reprehenderit facere nam tempora quasi voluptatibus totam id perspiciatis illum provident distinctio, quia obcaecati reiciendis atque harum.</p>
+    <p id="pregunta" class="parrafo" onmousemove="capturaMove()">ESta de cauerdo con la informacion anterior si o no .</p>
+    <p id="indicacion" class="parrafo" onmousemove="capturaMove()">Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime beatae explicabo itaque, similique reprehenderit facere nam tempora quasi voluptatibus totam id perspiciatis illum provident distinctio, quia obcaecati reiciendis atque harum.</p>
+<input type="text" id="respuesta"
+name="respuesta" onkeyup="soltarTecla()" onkeypress="presionaTecla()" onkeydown="funcionInput()">
+<br><br>
+<button id="confirmar" name="btnrespuesta" onclick="capuraClick()">Enviar respuesta</button>
+<button id="teclado" on>presiona con una tecla</button>
+<button  ondblclick="capuraDobleClick()"> presiona dlclick</button>
+<script src="./main.js"></script>
+<script src="./js.js"></script>
+</body>
+</html>

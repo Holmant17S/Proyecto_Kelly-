@@ -1,0 +1,12 @@
+/* comentario */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.seccion1{
+    background:yellow ;
+}
+.seccion1{
+    background:rgb(96, 55, 140) ;
+}
